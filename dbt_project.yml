@@ -1,0 +1,27 @@
+# Name your project
+name: 'actual_vs_target'
+version: '1.0.0'
+
+# Profile used by this dbt project
+profile: 'actual_vs_target'
+
+# Project directories
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+# Files removed by dbt clean
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+# Model configurations
+models:
+  actual_vs_target:
+    # Use the default schema from profiles.yml
+
+  elementary:
+    +schema: elementary
